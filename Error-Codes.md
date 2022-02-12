@@ -15,3 +15,7 @@ It looks like there isn't a valid decal/image ID in your textbox.
 ## Error 004 (Texture Applier)
 
 It looks like there's no objects selected, try selecting some and try again!
+
+## Error 005 (Teleport System Creator)
+
+It looks like you haven't selected any objects to add into the teleport system, select some and try again!
